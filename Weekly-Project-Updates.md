@@ -64,6 +64,7 @@
 * Reorganized the client repo, created a repo for the server, created a new project repo
 * Created a Node server and helped deploy it with Skyla and Greg. Tears were shed by all parties involved during this step.
 * Successfully connected the React client with the Node server
+* Migrated the Wiki to the ProjectCapybara repo, finishing the repo reorganization
 ### Ahmad:
 
 ## Week of Jan 25 2022
