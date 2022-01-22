@@ -1,0 +1,2 @@
+- Login handled in client with Firebase Authentication (Google sign in)
+- We're going to need Firebase Admin running on the server [in order to verify user ID tokens](https://firebase.google.com/docs/auth/admin/verify-id-tokens) and allow users to access/edit their data
