@@ -23,7 +23,7 @@ TEAM T02 – Capstone
 * Python/R for graphs and charts
 * Easy-NPM 
 * Cloud
-* GCP
+* Azure
 * Front-End
 * Web framework (e.g. React or Angular)
 * JavaScript/TypeScript
