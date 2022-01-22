@@ -1,0 +1,85 @@
+## Week of Jan 11 2022
+
+### Skyla: 
+* Added several competitor analysis documentation to ongoing competitor document 
+> * Able to identify key features that all our competitors have 
+* Created a document detailing government incentives for going green 
+* Disclosed conflict of interest to professor and reorganized customer and advisory positions 
+* Still need to talk to Justin about deploying starter webapp to cloud
+* Participated in team planning meeting and created scrum framework and tooling
+
+### Greg: 
+* Found link to power  consumption database.
+* Combed through government incentives lists for applicable information to our idea.
+* Found document outlining Canada's current Green plan
+* Still need to look into foreign ESG policies.
+
+### Elise: 
+* Created competitor analysis document outlining different features provided by Canadian and international companies to scope out competition
+* Created an email template to send out to small business for product testing purposes
+* Created a document providing useful resources on Greenhouse Gas Emissions and Diversity Hiring toolkits for dashboard guidelines
+* Reached out to 2 companies for testing purposes
+* Participated in team planning meeting
+
+### Max: 
+* Contacted Carley (@theurbanelement) to confirm her participation as a testing customer, need to revisit and set up a meeting sometime this week to “onboard” onto the project.
+* Added milestones defined on the trello board into github repo as issues for easier tracking of what’s done on the dev side
+* Looking into testing frameworks to automate our QA process when we start more development.
+* Participated in team planning meetings.
+
+### Justin: 
+* Looked into more upcoming/in-progress EU regulations
+* Researched competing software
+* Started work on the React client
+* Set up the dev branch for the React client
+* Met with Mustafa, briefly discussed some useful features for the app
+
+### Ahmad: 
+* Created canadian government climate plan document to better understand current legislation
+* Contacted two contracting/consulting businesses via phone to onboard product testers and advisors
+* Still need to contact uOttawa environmental law team
+* Still need to make document highlighting future legislation affecting small to medium business
+* Participated in team planning meetings
+
+
+## Week of Jan 18 2022
+
+### Skyla:
+* Deployed client on the cloud
+* Deployed server on the cloud
+* created a weborigin file for the server to make it work
+* Worked with justin throughout the week to get the client and server connected and talking to each other 
+* migrated documents to github wiki 
+* worked with Database team to explore database hosting options --> settled on either cosmos db or azure sql 
+* assisted in the creation of the database schema for project
+### Greg:
+* Created database schema with Ahmad and Elise and have a schema diagram.
+* Worked with Skyla and Justin to deploy Node server, discovered how to add guest users to external Azure directory (Not uOttawa).
+### Elise:
+### Max:
+### Justin:
+* Investigated the use of Firebase Authentication for sign-in, as well as best practices to allow logged in users to access/edit their data on our server
+* Added a basic login component, using Firebase Authentication
+* Investigated the addition of a Node server to the project and came up with a solution that would allow for additional clients in the future (mobile, etc)
+* Reorganized the client repo, created a repo for the server, created a new project repo
+* Created a Node server and helped deploy it with Skyla and Greg. Tears were shed by all parties involved during this step.
+* Successfully connected the React client with the Node server
+### Ahmad:
+
+## Week of Jan 25 2022
+
+### Skyla:
+### Greg:
+### Elise:
+### Max:
+### Justin:
+### Ahmad:
+
+## Week of Feb 1 2022
+
+### Skyla:
+### Greg:
+### Elise:
+### Max:
+### Justin:
+### Ahmad:
