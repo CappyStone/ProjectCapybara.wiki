@@ -1,0 +1,16 @@
+https://docs.google.com/document/d/1fs43z7q0_RBTMRBALLB0Bc3U_kpZIFipnn_bSUl1tbI/edit
+
+https://www.energystar.gov/products/spec?s=mega
+
+Diagram : https://app.diagrams.net/#G1GRqQt-n3dLDzsRZz2b3x9jb_uv5vMWPw
+
+## Schema
+* User(UserID, Name, isAdmin, CompanyID)
+* Company(CompanyID, Name, Address, EquipmentID, VehicleID, ComponentID)
+* EmployedBy(UserID, CompanyID)
+* Tools(ToolID, Type, Name, kWh/y, accepted)
+* Vehicles(VehicleID, Type, Name, gas/powerUsage, accepted)
+* Renovations(RenovationID, Type, Name, Efficiency, accepted)
+* ToolsOwnedBy(UserID, CompanyID, amount)
+* VehiclesOwnedBy(UserID, CompanyID, amount)
+* RenovationsOwnedBy(UserID, CompanyID, amount)
