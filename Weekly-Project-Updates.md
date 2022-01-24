@@ -56,6 +56,7 @@
 * Created database schema with Ahmad and Elise and have a schema diagram.
 * Worked with Skyla and Justin to deploy Node server, discovered how to add guest users to external Azure directory (Not uOttawa).
 * Created local testing file with Selenium to click on 'Login with Google' button.
+* Called Max and introduced him to testing with Selenium so we could test Safari's browser on a Mac.
 ### Elise:
 ### Max:
 ### Justin:
