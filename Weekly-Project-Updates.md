@@ -60,6 +60,9 @@
 * Called Max and introduced him to testing with Selenium so we could test Safari's browser on a Mac.
 
 **Elise:**
+*Conceptualized and designed schema for database with Greg & Ahmad: discussed tables, variables, keys and relations and built a schema diagram
+*Added Milestones to Github and restructured Issues
+*Researched datasets for efficiency of household/office products with Greg & Ahmad
 
 **Max:**
 * Worked on developing the style guide for us, colour palette, making mockups of various pages that could exist.
