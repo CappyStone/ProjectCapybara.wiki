@@ -62,10 +62,10 @@
 **Elise:**
 
 **Max:**
-*Worked on developing the style guide for us, colour palette, making mockups of various pages that could exist.
-*Called with Greg to discuss Selenium testing for front-end testing (I will be creating and running the safari front-end test).
-*Re-emailed Carley (might be getting drowned out by her various coffee shop setups).
-*Quickly assisted with DB meeting, to settle a design idea.
+* Worked on developing the style guide for us, colour palette, making mockups of various pages that could exist.
+* Called with Greg to discuss Selenium testing for front-end testing (I will be creating and running the safari front-end test).
+* Re-emailed Carley (might be getting drowned out by her various coffee shop setups).
+* Quickly assisted with DB meeting, to settle a design idea.
 
 **Justin:**
 * Investigated the use of Firebase Authentication for sign-in, as well as best practices to allow logged in users to access/edit their data on our server
