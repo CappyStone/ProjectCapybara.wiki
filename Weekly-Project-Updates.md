@@ -68,7 +68,11 @@
 * Successfully connected the React client with the Node server
 * Migrated the Wiki to the ProjectCapybara repo, finishing the repo reorganization
 ### Ahmad:
-
+* Meeting with Greg and Elise to brainstorm and work on creating database schema
+* Worked alongside Elise & Greg to research and find datasets for efficiency of household/office products
+* Found callable APIs from energystar, still need to figure out connecting it to our database
+* Still need to research fuel efficiency/lifetime dataset for cars
+* Still need to populate database
 ## Week of Jan 25 2022
 
 ### Skyla:
