@@ -41,7 +41,7 @@
 * Still need to make document highlighting future legislation affecting small to medium business
 * Participated in team planning meetings
 
-
+---
 ## Week of Jan 18 2022
 
 **Skyla:**
@@ -82,20 +82,33 @@
 * Found callable APIs from energystar, still need to figure out connecting it to our database
 * Still need to research fuel efficiency/lifetime dataset for cars
 * Still need to populate database
+
+---
 ## Week of Jan 25 2022
 
-### Skyla:
-### Greg:
-### Elise:
-### Max:
-### Justin:
-### Ahmad:
+**Skyla:**
 
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+
+**Ahmad:**
+
+---
 ## Week of Feb 1 2022
 
-### Skyla:
-### Greg:
-### Elise:
-### Max:
-### Justin:
-### Ahmad:
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+
+**Ahmad:**
