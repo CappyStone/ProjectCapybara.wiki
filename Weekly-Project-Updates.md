@@ -99,7 +99,7 @@
 
 **Justin:**
 * Purchased the domain name [greenstorm.xyz](https://www.greenstorm.xyz)
-* Pointed our domain at the React client
+* Configured our domain name with Skyla, pointing it at the React client
 
 **Ahmad:**
 
