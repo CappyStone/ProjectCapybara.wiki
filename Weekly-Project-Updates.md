@@ -98,7 +98,7 @@
 **Max:**
 
 **Justin:**
-* Purchased the domain name [greenstorm.xyz](greenstorm.xyz)
+* Purchased the domain name [greenstorm.xyz](https://greenstorm.xyz)
 * Pointed our domain at the React client
 
 **Ahmad:**
