@@ -75,7 +75,7 @@
 * Added a basic login component, using Firebase Authentication
 * Investigated the addition of a Node server to the project and came up with a solution that would allow for additional clients in the future (mobile, etc)
 * Reorganized the client repo, created a repo for the server, created a new project repo
-* Created a Node server and helped deploy it with Skyla and Greg. Tears were shed by all parties involved during this step.
+* Created a Node server (using Express) and helped deploy it with Skyla and Greg. Tears were shed by all parties involved during this step.
 * Successfully connected the React client with the Node server
 * Migrated the Wiki to the ProjectCapybara repo, finishing the repo reorganization
 
@@ -100,6 +100,8 @@
 **Justin:**
 * Purchased the domain name [greenstorm.xyz](https://www.greenstorm.xyz)
 * Configured our domain name with Skyla, pointing it at the React client
+* Configured Firebase Admin on the server for login token verification and added a test for this to the client
+* Added the ability for the client to call the localhost server when running on localhost, and the deployed server when running in production
 
 **Ahmad:**
 
