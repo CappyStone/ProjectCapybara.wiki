@@ -92,6 +92,8 @@
 **Skyla:**
 
 **Greg:**
+* Added logout button.
+* Created email for testing purposes.
 
 **Elise:**
 
