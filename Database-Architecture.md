@@ -14,3 +14,14 @@ Diagram : https://app.diagrams.net/#G1GRqQt-n3dLDzsRZz2b3x9jb_uv5vMWPw
 * ToolsOwnedBy(UserID, CompanyID, amount)
 * VehiclesOwnedBy(UserID, CompanyID, amount)
 * RenovationsOwnedBy(UserID, CompanyID, amount)
+
+## Meeting Notes
+
+### January 29th
+* Decided on Cosmos DB for the database
+* Created containers to structure database
+* Created items using JSON commands
+
+### Next Steps
+* Wiki with guidelines and formatting for JSON
+* Connecting to Firebase server (with Justin and Max’s help)
