@@ -22,6 +22,6 @@ Diagram : https://app.diagrams.net/#G1GRqQt-n3dLDzsRZz2b3x9jb_uv5vMWPw
 * Created containers to structure database
 * Created items using JSON commands
 
-### Next Steps
-* Wiki with guidelines and formatting for JSON
-* Connecting to Firebase server (with Justin and Max’s help)
+* Next Steps
+> * Wiki with guidelines and formatting for JSON
+> * Connecting to Firebase server (with Justin and Max’s help)
