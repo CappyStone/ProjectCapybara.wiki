@@ -90,6 +90,10 @@
 ## Week of Jan 25 2022
 
 **Skyla:**
+* Created Cosmos DB resource on Azure
+* Experimented with inner workings of Cosmos -> running queries, adding data, etc
+* Created a template node.js project with the db connections and data manipulation methods
+* Approved 2 pull requests for Justin 
 
 **Greg:**
 * Added logout button.
