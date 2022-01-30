@@ -108,6 +108,7 @@
 * Configured our domain name with Skyla, pointing it at the React client
 * Configured Firebase Admin on the server for login token verification and added a test for this to the client
 * Added the ability for the client to call the localhost server when running on localhost, and the deployed server when running in production
+* Reviewed and approved a pull request by Greg
 
 **Ahmad:**
 
