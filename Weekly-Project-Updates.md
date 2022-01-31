@@ -94,6 +94,7 @@
 * Experimented with inner workings of Cosmos -> running queries, adding data, etc
 * Created a template node.js project with the db connections and data manipulation methods
 * Approved 2 pull requests for Justin 
+* linked custom domain name to static web app
 
 **Greg:**
 * Added logout button.
