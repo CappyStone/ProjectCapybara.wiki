@@ -118,6 +118,10 @@
 * Reviewed and approved a pull request by Greg
 
 **Ahmad:**
+* Worked with greg to set up server connection to database
+* Reviewed list of product databases and APIs to use in the database
+* Started doing some reading on cosmosDB and NodeJS
+* Need to ask about storing secrets for servers and databases
 
 ---
 ## Week of Feb 1 2022
