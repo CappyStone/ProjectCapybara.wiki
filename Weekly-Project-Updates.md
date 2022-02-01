@@ -105,6 +105,10 @@
 **Elise:**
 
 **Max:**
+* Created (very low fidelity) UI mockups for the login screen and main dashboard to get a sense of the look and feel of these pages with the chosen colours.
+* Consulted my graphic design friend on the logo I created
+* Added all the necessary assets as .PNGs to the drive, so feel free to use them
+
 
 **Justin:**
 * Purchased the domain name [greenstorm.xyz](https://www.greenstorm.xyz)
