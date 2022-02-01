@@ -97,6 +97,7 @@
 * linked custom domain name to static web app
 
 **Greg:**
+* Ran selenium tests for Justin changes
 * Added logout button.
 * Created email for testing purposes.
 * Made test container on cosmosDB and followed quickstart guide
