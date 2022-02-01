@@ -99,6 +99,8 @@
 **Greg:**
 * Added logout button.
 * Created email for testing purposes.
+* Made test container on cosmosDB and followed quickstart guide
+* Connected CapybaraServer to test container (code on new branch, not pushed yet)
 
 **Elise:**
 
