@@ -136,5 +136,7 @@
 **Max:**
 
 **Justin:**
+* Set up React Router to support multiple pages
+* Refactored the client to separate the tests into a Diagnostics page, then added a placeholder Dashboard page
 
 **Ahmad:**
