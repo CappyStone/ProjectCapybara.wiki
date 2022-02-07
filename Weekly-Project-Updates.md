@@ -104,6 +104,9 @@
 * Connected CapybaraServer to test container (code on new branch, not pushed yet)
 
 **Elise:**
+* Met with teammates to discuss and test cosmosDB to connect to the server.
+* Created container and attributes in cosmosDB using Microsoft guide.
+* Consulted EnergyStar guide for product metrics.
 
 **Max:**
 * Created (very low fidelity) UI mockups for the login screen and main dashboard to get a sense of the look and feel of these pages with the chosen colours.
