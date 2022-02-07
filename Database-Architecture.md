@@ -9,6 +9,10 @@
 
 
 
+## Schema
+* Company(companyID, companyName, companyAddress, companyContactEmail, employees, ownedEquipment)
+* Equipment(equipmentID, category, tags, productName, description, manufacturer, serialNumber, greenScore, efficiencyRating, estimatedPrice)
+
 
 # Old Schema
 https://docs.google.com/document/d/1fs43z7q0_RBTMRBALLB0Bc3U_kpZIFipnn_bSUl1tbI/edit
