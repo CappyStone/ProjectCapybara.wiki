@@ -1,3 +1,16 @@
+# Updated schema as of Feb 7 2022
+![overall schema](https://drive.google.com/uc?export=view&id=1TSUH8urUSwqKOKFeNlsmxxEYaxF5qUFB)
+
+
+
+
+
+
+
+
+
+
+# Old Schema
 https://docs.google.com/document/d/1fs43z7q0_RBTMRBALLB0Bc3U_kpZIFipnn_bSUl1tbI/edit
 
 https://www.energystar.gov/products/spec?s=mega
