@@ -32,9 +32,9 @@ Diagram : https://app.diagrams.net/#G1GRqQt-n3dLDzsRZz2b3x9jb_uv5vMWPw
 * VehiclesOwnedBy(UserID, CompanyID, amount)
 * RenovationsOwnedBy(UserID, CompanyID, amount)
 
-## Meeting Notes
+# Meeting Notes
 
-### January 29th
+## January 29th
 * Decided on Cosmos DB for the database
 * Created containers to structure database
 * Created items using JSON commands
