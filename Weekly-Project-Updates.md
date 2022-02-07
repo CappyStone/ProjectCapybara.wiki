@@ -135,6 +135,10 @@
 **Greg:**
 
 **Elise:**
+* Discussed a different implementation of the schema database.
+* Redesigned the database schema into fewer containers to meet cosmosDB standards with Skyla and Greg.
+* Created an updated schema diagram with a high level view of containers as well as low level view of the attributes' data structure.
+* Updated the Database Architecture wiki page.
 
 **Max:**
 
