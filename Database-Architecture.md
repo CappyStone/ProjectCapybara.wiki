@@ -1,11 +1,9 @@
 # Updated schema as of Feb 7 2022
 ![overall schema](https://drive.google.com/uc?export=view&id=1TSUH8urUSwqKOKFeNlsmxxEYaxF5qUFB)
 
+![company container schema](https://drive.google.com/uc?export=view&id=1omKPuH7cyPkFbnoiKHnRIppI2Cztwumy)
 
-
-
-
-
+![company equipment schema](https://drive.google.com/uc?export=view&id=1Qb9fv8vGPjHvB5N3FogUGTEoQHxnGhfE)
 
 
 
