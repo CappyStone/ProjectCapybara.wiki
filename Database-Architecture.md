@@ -32,6 +32,13 @@ Diagram : https://app.diagrams.net/#G1GRqQt-n3dLDzsRZz2b3x9jb_uv5vMWPw
 
 # Meeting Notes
 
+## February 7th
+* Redesigned database schema.
+* Redesign schema diagram.
+
+* Next Steps
+> * Implement database on CosmosDB.
+
 ## January 29th
 * Decided on Cosmos DB for the database
 * Created containers to structure database
