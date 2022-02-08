@@ -141,6 +141,7 @@
 * Updated the Database Architecture wiki page.
 
 **Max:**
+* Added styling on login landing page...sans logo for now, since we haven't settled on one; might have to rework some of the CSS when the logo is added, but didn't touch the HTML per the request of Justin (working on the same branch).
 
 **Justin:**
 * Set up React Router to support multiple pages
