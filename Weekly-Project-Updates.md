@@ -137,6 +137,8 @@
 * created sprint retrospective
 
 **Greg:**
+* Updated database schema to comply with cosmosDB standards, minimal amount of containers as possible with Skyla and Elise.
+* Updated Schema diagram along with Skyla and Elise.
 
 **Elise:**
 * Discussed a different implementation of the schema database.
