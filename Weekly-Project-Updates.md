@@ -131,6 +131,10 @@
 ## Week of Feb 1 2022
 
 **Skyla:**
+* met with Justin and Greg to implement first feature --> company sign up
+* encountered issues with the database connections, need to continue work on that
+* met with DB team and implemented new schema 
+* created sprint retrospective
 
 **Greg:**
 
