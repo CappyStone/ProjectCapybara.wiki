@@ -137,6 +137,7 @@
 * created sprint retrospective
 
 **Greg:**
+* Removed hardcoded db key and added it to azure server as a environment variable.
 * Updated database schema to comply with cosmosDB standards, minimal amount of containers as possible with Skyla and Elise.
 * Updated Schema diagram along with Skyla and Elise.
 
