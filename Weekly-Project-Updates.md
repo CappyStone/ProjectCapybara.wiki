@@ -153,5 +153,6 @@
 * Set up React Router to support multiple pages
 * Refactored the client to separate the tests into a Diagnostics page
 * Added a placeholder Dashboard page
+* Began working on company creation feature (and pre-requisite functions) with Skyla and Greg
 
 **Ahmad:**
