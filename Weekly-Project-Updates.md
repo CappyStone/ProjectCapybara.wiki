@@ -157,3 +157,22 @@
 * Began working on company creation feature (and pre-requisite functions) with Skyla and Greg
 
 **Ahmad:**
+
+---
+## Week of Feb 8 2022
+
+**Skyla:**
+
+
+**Greg:**
+* Informed Ahmad of DB changes
+* Ahmad and I created containers for project and fake data to see JSON formatting.
+* Assisted Skyla and Elise with await/async functionality.
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+
+**Ahmad:**
