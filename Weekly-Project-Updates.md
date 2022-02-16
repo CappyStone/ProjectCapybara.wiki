@@ -162,6 +162,16 @@
 ## Week of Feb 8 2022
 
 **Skyla:**
+* Assisted Database team with new changes 
+* Created fake data to work with for development 
+* Worked with Elise throughout the week to create APIs in the server to connect with the database and complete the following operations:
+** Get company data based on employee email address
+** Get equipment data based on equipment ID 
+** add a new company to the data base
+
+* still in progress: 
+** add a new employee to a company 
+** add a new piece of equipment to a company 
 
 
 **Greg:**
