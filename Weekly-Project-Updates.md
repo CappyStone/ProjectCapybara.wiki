@@ -193,3 +193,5 @@
 * Did some work for company creation feature
 
 **Ahmad:**
+* Met with Greg to catch up on db changes
+* Did some reading and learning about cosmos, react and node
