@@ -174,5 +174,8 @@
 **Max:**
 
 **Justin:**
+* Refactored the server app. Routes for different functions have their own files, and code for accessing the database is its own file.
+* Got my booster shot and departed the land of the living for a couple days
+* Did some work for company creation feature
 
 **Ahmad:**
