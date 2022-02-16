@@ -174,6 +174,7 @@
 **Max:**
 * Destroyed copyright issues with using iCloud cloud icon in logo.
 * SVGed the logo assets.
+* Added assets folder under CapybaraClient/public/assets.
 
 **Justin:**
 * Refactored the server app. Routes for different functions have their own files, and code for accessing the database is its own file.
