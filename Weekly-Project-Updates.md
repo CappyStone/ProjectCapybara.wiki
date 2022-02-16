@@ -195,3 +195,22 @@
 **Ahmad:**
 * Met with Greg to catch up on db changes
 * Did some reading and learning about cosmos, react and node
+
+---
+## Week of Feb 15 2022
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Changed Get requests to database API to POST requests
+* Added checks to ensure the database API doesn't return undefined values
+* Added the New Company flow to the React client
+* Modified the conditions for a login prompt, so that the diagnostics page (and any other informational page in the future) can be accessed without an account
+
+**Ahmad:**
