@@ -212,5 +212,6 @@
 * Added checks to ensure the database API doesn't return undefined values
 * Added the New Company flow to the React client
 * Modified the conditions for a login prompt, so that the diagnostics page (and any other informational page in the future) can be accessed without an account
+* Added a database connection test to diagnostics page (required a new container in our CosmosDB)
 
 **Ahmad:**
