@@ -206,6 +206,8 @@
 * created postman api connections and shared with team, Max created shared postman team so we can all access these commands
 
 **Greg:**
+* Worked with Skyla to clean up access-db.js file, clean up redundant connections.
+* Created new repo for Automated jobs, script for migrating/cloning DB will uploaded there.
 
 **Elise:**
 
