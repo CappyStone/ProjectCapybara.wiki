@@ -203,6 +203,7 @@
 * created a new api to create a company
 * worked with greg to change the database schema a little bit to work better with cosmos workflow 
 * in the middle of working on an api to add a new employee to a company, should be done by tomorrow 
+* created postman api connections and shared with team, Max created shared postman team so we can all access these commands
 
 **Greg:**
 
