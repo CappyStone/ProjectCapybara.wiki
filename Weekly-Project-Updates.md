@@ -210,6 +210,9 @@
 **Elise:**
 
 **Max:**
+* Did some small work on the landing page, still trying to get the logo to be in the right spot
+* Developed API call for creating a new piece of equipment (with Elise)
+* Created postman workspace so that we all have access so the current API testing files
 
 **Justin:**
 * Changed Get requests to database API to POST requests
