@@ -200,6 +200,9 @@
 ## Week of Feb 15 2022
 
 **Skyla:**
+* created a new api to create a company
+* worked with greg to change the database schema a little bit to work better with cosmos workflow 
+* in the middle of working on an api to add a new employee to a company, should be done by tomorrow 
 
 **Greg:**
 
