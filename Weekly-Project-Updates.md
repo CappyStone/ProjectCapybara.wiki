@@ -210,6 +210,8 @@
 * Created new repo for Automated jobs, script for migrating/cloning DB will uploaded there.
 
 **Elise:**
+* Developed API call for creating new equipment for a company on a Live Share session with Max
+* Tested API calls with Postman for POST requests with Max and Skyla
 
 **Max:**
 * Did some small work on the landing page, still trying to get the logo to be in the right spot
