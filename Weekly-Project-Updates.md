@@ -226,3 +226,20 @@
 * Added a database connection test to diagnostics page (required a new container in our CosmosDB)
 
 **Ahmad:**
+
+---
+## Week of Feb 22 2022
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Added ability for server to detect and prevent duplicate company creation
+* Added ability to create new companies from the client
+
+**Ahmad:**
