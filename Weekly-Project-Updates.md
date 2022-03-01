@@ -237,6 +237,8 @@
 **Elise:**
 
 **Max:**
+* Added logo to landing page
+* Fixed up some placeholder links to the bottom of the page
 
 **Justin:**
 * Added ability for server to detect and prevent duplicate company creation
