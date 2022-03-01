@@ -241,5 +241,7 @@
 **Justin:**
 * Added ability for server to detect and prevent duplicate company creation
 * Added ability to create new companies from the client
+* Created a paginated flow for company creation
+* Did a minor stylesheet refactor
 
 **Ahmad:**
