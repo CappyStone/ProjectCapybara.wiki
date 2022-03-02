@@ -260,3 +260,19 @@
 
 **Ahmad:**
 * Met with Greg to create DB backend tests.
+
+---
+## Week of March 1 2022
+
+**Skyla:**
+
+**Greg:**
+*Called Skyla to get tests running in Github actions
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+
+**Ahmad:**
