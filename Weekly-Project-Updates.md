@@ -239,6 +239,7 @@
 **Max:**
 * Added logo to landing page
 * Fixed up some placeholder links to the bottom of the page
+* Fixed merge conflict with Justin's prior merge (thx for the css fixes)
 
 **Justin:**
 * Added ability for server to detect and prevent duplicate company creation
