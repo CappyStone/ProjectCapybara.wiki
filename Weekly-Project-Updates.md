@@ -242,6 +242,9 @@
 * Added getCompanyByContactEmail api
 
 **Elise:**
+* Created APIs for incrementing the equipmentID with Skyla
+* Assisted Skyla with addEmployee API and isAdmin API to check if employee is administrator
+* Will look into PowerBI integration
 
 **Max:**
 * Added logo to landing page
