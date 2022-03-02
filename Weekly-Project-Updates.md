@@ -256,3 +256,4 @@
 * Re-added log out button
 
 **Ahmad:**
+* Met with Greg to create DB backend tests.
