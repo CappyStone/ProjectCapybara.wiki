@@ -267,7 +267,7 @@
 **Skyla:**
 
 **Greg:**
-*Called Skyla to get tests running in Github actions
+* Called Skyla to get tests running in Github actions
 
 **Elise:**
 
