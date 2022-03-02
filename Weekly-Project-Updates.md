@@ -268,6 +268,7 @@
 
 **Greg:**
 * Called Skyla to get tests running in Github actions
+* Added revert production DB method to CapybaraAutomation
 
 **Elise:**
 
