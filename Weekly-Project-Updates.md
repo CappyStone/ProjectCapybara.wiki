@@ -237,6 +237,9 @@
 
 
 **Greg:**
+* Created DB Migration script in CapybaraAutomation Repo
+* Met with Ahmad to create DB backend tests.
+* Added getCompanyByContactEmail api
 
 **Elise:**
 
