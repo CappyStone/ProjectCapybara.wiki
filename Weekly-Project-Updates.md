@@ -231,6 +231,10 @@
 ## Week of Feb 22 2022
 
 **Skyla:**
+* created several apis with elise, max and greg
+* created more issues and organized github project
+* started investigating powerbi integrations --> i think it will cost money but lets see
+
 
 **Greg:**
 
