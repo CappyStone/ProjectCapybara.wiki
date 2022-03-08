@@ -288,3 +288,5 @@
 * Made progress on company creation flow so that the dashboard for a new company loads once the company has been created
 
 **Ahmad:**
+* Created API and logic to add/remove equipment and associate it with a company
+* Created API and logic to update equipment associated to a company
