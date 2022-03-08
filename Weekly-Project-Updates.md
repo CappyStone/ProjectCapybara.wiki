@@ -271,6 +271,10 @@
 * Added revert production DB method to CapybaraAutomation
 
 **Elise:**
+* Created separate API to increment equipmentId (just updating - not creating new equipment)
+* Created API to give an employee admin privileges
+* Created API to take away employee admin privileges
+* Met with TA to discuss progress and preparation for our presentation
 
 **Max:**
 
