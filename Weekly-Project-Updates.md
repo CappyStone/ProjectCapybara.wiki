@@ -284,5 +284,7 @@
 **Max:**
 
 **Justin:**
+* Added automatic admin email detection
+* Made progress on company creation flow so that the dashboard for a new company loads once the company has been created
 
 **Ahmad:**
