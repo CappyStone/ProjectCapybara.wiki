@@ -265,6 +265,11 @@
 ## Week of March 1 2022
 
 **Skyla:**
+* Worked with Greg to get Database tests running 
+* Edited workflow file several times to enable test cases
+* Added database key secrets on github and accessed them through workflow file 
+* Worked with Elise and Ahmad to knowledge transfer and guide API development 
+* Had several midterms and assignments due this week, did not get a chance to work on assigned issues - will pick up next week
 
 **Greg:**
 * Called Skyla to get tests running in Github actions
