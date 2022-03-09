@@ -282,6 +282,9 @@
 * Met with TA to discuss progress and preparation for our presentation
 
 **Max:**
+* Helped Greg get a test working for testing some POST
+* Did some CSS styling (not pushed yet)
+* Contacted Carley to try and set up a meeting soon (she's hella busy)
 
 **Justin:**
 * Added automatic admin email detection
