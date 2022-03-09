@@ -274,6 +274,8 @@
 **Greg:**
 * Called Skyla to get tests running in Github actions
 * Added revert production DB method to CapybaraAutomation
+* Add api testing with help from Max and Skyla
+
 
 **Elise:**
 * Created separate API to increment equipmentId (just updating - not creating new equipment)
