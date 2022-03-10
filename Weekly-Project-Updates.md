@@ -295,3 +295,20 @@
 **Ahmad:**
 * Created API and logic to add/remove equipment and associate it with a company
 * Created API and logic to update equipment associated to a company
+
+---
+## Week of March 8 2022
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Added a persistent navigation bar to the client
+* Moved log out button to the navigation bar
+
+**Ahmad:**
