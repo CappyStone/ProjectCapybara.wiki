@@ -317,5 +317,7 @@
 * Added user management page to client
 * Added list of employees to user management page
 * Cleaned up client routing
+* Began work on employee adding/removal
+* Identified some upcoming issues with employee addition/removal
 
 **Ahmad:**
