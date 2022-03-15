@@ -300,6 +300,10 @@
 ## Week of March 8 2022
 
 **Skyla:**
+* Added error handling to all api's created to ensure that the server won't crash
+* Approved a bunch of pull request 
+* Created an API to remove an employee from a company 
+* Had several midterms this week, could not do much work on capstone
 
 **Greg:**
 
