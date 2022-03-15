@@ -310,5 +310,7 @@
 **Justin:**
 * Added a persistent navigation bar to the client
 * Moved log out button to the navigation bar
+* Added user management page to client
+* Added list of employees to user management page
 
 **Ahmad:**
