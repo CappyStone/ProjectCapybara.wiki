@@ -310,6 +310,8 @@
 **Elise:**
 
 **Max:**
+* Set up meeting with Carley Thursday at 5pm
+* Approved Greg PR for some API testing
 
 **Justin:**
 * Added a persistent navigation bar to the client
