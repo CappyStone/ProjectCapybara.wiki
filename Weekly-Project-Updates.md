@@ -308,6 +308,9 @@
 **Greg:**
 
 **Elise:**
+* Currently building the Delete Company API
+* Approved PRs for other APIs from Skyla and Ahmad
+* Implemented error handling for APIs based on Skyla's recommendation
 
 **Max:**
 * Set up meeting with Carley Thursday at 5pm
