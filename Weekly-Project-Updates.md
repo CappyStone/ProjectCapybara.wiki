@@ -324,3 +324,5 @@
 * Identified some upcoming issues with employee addition/removal
 
 **Ahmad:**
+* Adding functionality to remove a company from the database
+* Meeting this week with carley and the team on Thursday
