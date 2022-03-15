@@ -312,5 +312,6 @@
 * Moved log out button to the navigation bar
 * Added user management page to client
 * Added list of employees to user management page
+* Cleaned up client routing
 
 **Ahmad:**
