@@ -306,6 +306,8 @@
 * Had several midterms this week, could not do much work on capstone
 
 **Greg:**
+* Added api test cases for giving and taking admin privilege's, and removing employee from company.
+* Approved Elise's and Ahmad's PRs.
 
 **Elise:**
 * Currently building the Delete Company API
@@ -328,4 +330,4 @@
 
 **Ahmad:**
 * Adding functionality to remove a company from the database
-* Meeting this week with carley and the team on Thursday
+* Meeting this week with Carley and the team on Thursday
