@@ -2,7 +2,7 @@
 
 **Skyla:** 
 * Added several competitor analysis documentation to ongoing competitor document 
-> * Able to identify key features that all our competitors have 
+* Able to identify key features that all our competitors have 
 * Created a document detailing government incentives for going green 
 * Disclosed conflict of interest to professor and reorganized customer and advisory positions 
 * Still need to talk to Justin about deploying starter webapp to cloud
