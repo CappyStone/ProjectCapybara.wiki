@@ -331,3 +331,21 @@
 **Ahmad:**
 * Adding functionality to remove a company from the database
 * Meeting this week with Carley and the team on Thursday
+
+---
+## Week of March 15 2022
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Added feature preventing the only admin of a company from removing themselves to both the server and the client
+* Finished employee removal support in client
+* Changed company creation API to create/search for companies from company email rather than admin
+
+**Ahmad:**
