@@ -354,5 +354,7 @@
 * Added feature preventing the only admin of a company from removing themselves to both the server and the client
 * Finished employee removal support in client
 * Changed company creation API to create/search for companies from company email rather than admin
+* Began work on employee addition feature
+* Started building modal popup for employee invitation
 
 **Ahmad:**
