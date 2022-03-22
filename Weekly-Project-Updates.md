@@ -336,6 +336,8 @@
 ## Week of March 15 2022
 
 **Skyla:**
+* took over the delete company api 
+* did lots and lots of pm work, created phase two project plan
 
 **Greg:**
 * Added API test cases for adding/updating/removing equipment, as well as changing variable names to be more readable.
