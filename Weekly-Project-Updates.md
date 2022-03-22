@@ -343,6 +343,7 @@
 * Added API test cases for adding/updating/removing equipment, as well as changing variable names to be more readable.
 * Briefly worked with Justin on stopping Admin from deleting themselves if no other admins present.
 * Assisted Skyla in creating config.js file and fixing DeleteCompanyAPI branch
+* Add negative test cases.
 
 **Elise:**
 
