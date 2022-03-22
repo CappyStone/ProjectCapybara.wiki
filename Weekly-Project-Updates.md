@@ -359,3 +359,4 @@
 * Started building modal popup for employee invitation
 
 **Ahmad:**
+* Struggling with courses
