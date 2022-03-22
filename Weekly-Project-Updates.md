@@ -344,6 +344,7 @@
 * Briefly worked with Justin on stopping Admin from deleting themselves if no other admins present.
 * Assisted Skyla in creating config.js file and fixing DeleteCompanyAPI branch
 * Add negative test cases.
+* Transcribed meeting with Carley.
 
 **Elise:**
 * got covid
