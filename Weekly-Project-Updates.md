@@ -347,7 +347,6 @@
 **Max:**
 * Assisted in meeting with Carley to plan the dashboard.
 * Re-searched js charting/graphing libraries that are compatible with REACT
-* 
 
 **Justin:**
 * Added feature preventing the only admin of a company from removing themselves to both the server and the client
