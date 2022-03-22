@@ -346,7 +346,7 @@
 * Add negative test cases.
 
 **Elise:**
-
+* got covid
 **Max:**
 * Assisted in meeting with Carley to plan the dashboard.
 * Re-searched js charting/graphing libraries that are compatible with REACT
