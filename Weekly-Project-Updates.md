@@ -362,3 +362,19 @@
 
 **Ahmad:**
 * Struggling with courses
+
+---
+## Week of March 22 2022
+
+**Skyla:**
+
+**Greg:**
+* We use the ```const``` keyword and then change it....... probably should use ```let``` or ```var```
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+
+**Ahmad:**
