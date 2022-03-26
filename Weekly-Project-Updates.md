@@ -376,5 +376,7 @@
 **Max:**
 
 **Justin:**
+* Added a modal form for adding users to the client
+* Updated the server with Greg and Skyla to support user addition from the client
 
 **Ahmad:**
