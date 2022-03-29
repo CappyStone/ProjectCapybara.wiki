@@ -180,6 +180,10 @@
 * Assisted Skyla and Elise with await/async functionality.
 
 **Elise:**
+* Worked with Skyla throughout the week to create APIs in the server to connect with the database and complete the following operations:
+** Get company data based on employee email address
+** Get equipment data based on equipment ID 
+** add a new company to the data base
 
 **Max:**
 * Destroyed copyright issues with using iCloud cloud icon in logo.
@@ -378,6 +382,7 @@
 * Updated tests to test deleteCompany and reflect changes made to addEmployee API
 
 **Elise:**
+* Created the final presentation for the business need, tech stack, team roles, demo & semester 2 plan
 
 **Max:**
 * Helped style the dashboard with Skyla
