@@ -373,7 +373,9 @@
 * worked with max to style the dashboard
 
 **Greg:**
-* We use the ```const``` keyword and then change it....... probably should use ```let``` or ```var```
+* We use the ```const``` keyword and then change it..., should probably use ```let``` or ```var``` (Should discuss)
+* Helped Justin update server to accommodate adding Users to company from client
+* Updated tests to test deleteCompany and reflect changes made to addEmployee API
 
 **Elise:**
 
