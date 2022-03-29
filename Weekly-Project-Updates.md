@@ -367,6 +367,10 @@
 ## Week of March 22 2022
 
 **Skyla:**
+* created the first designs for the dashboard
+* imported victory.js as the graph frame work
+* created 4 graphs with dummy data to demonstrate potential of the app
+* worked with max to style the dashboard
 
 **Greg:**
 * We use the ```const``` keyword and then change it....... probably should use ```let``` or ```var```
