@@ -374,6 +374,8 @@
 **Elise:**
 
 **Max:**
+* Helped style the dashboard with Skyla
+* Approved some PRs
 
 **Justin:**
 * Added a modal form for adding users to the client
