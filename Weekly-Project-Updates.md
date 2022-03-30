@@ -197,7 +197,7 @@
 * Did some work for company creation feature
 
 **Ahmad:**
-* Met with Greg to catch up on db changes
+* Met with Greg to catch up on db changes and create test containers as well as fake data
 * Did some reading and learning about cosmos, react and node
 
 ---
@@ -394,3 +394,4 @@
 * Updated the server with Greg and Skyla to support user addition from the client
 
 **Ahmad:**
+* Met with elise to work on the final presentation and semester 2 plan
