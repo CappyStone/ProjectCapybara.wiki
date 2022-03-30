@@ -181,9 +181,10 @@
 
 **Elise:**
 * Worked with Skyla throughout the week to create APIs in the server to connect with the database and complete the following operations:
-** Get company data based on employee email address
-** Get equipment data based on equipment ID 
-** add a new company to the data base
+* > Get company data based on employee email address
+* > Get equipment data based on equipment ID 
+* > add a new company to the data base
+* Worked on await/async functionality with Skyla & Greg.
 
 **Max:**
 * Destroyed copyright issues with using iCloud cloud icon in logo.
@@ -248,7 +249,7 @@
 **Elise:**
 * Created APIs for incrementing the equipmentID with Skyla
 * Assisted Skyla with addEmployee API and isAdmin API to check if employee is administrator
-* Will look into PowerBI integration
+* Looking into PowerBI integration for dashboard graphs
 
 **Max:**
 * Added logo to landing page
