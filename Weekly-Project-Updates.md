@@ -380,6 +380,7 @@
 * We use the ```const``` keyword and then change it..., should probably use ```let``` or ```var``` and use of parseFloat in APIS (Should discuss)
 * Helped Justin update server to accommodate adding Users to company from client
 * Updated tests to test deleteCompany and reflect changes made to addEmployee API
+* Added Company name to dashboard w/ Max
 
 **Elise:**
 * Created the final presentation for the business need, tech stack, team roles, demo & semester 2 plan
