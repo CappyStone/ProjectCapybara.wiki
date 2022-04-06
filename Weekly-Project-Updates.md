@@ -395,4 +395,27 @@
 * Updated the server with Greg and Skyla to support user addition from the client
 
 **Ahmad:**
-* Met with elise to work on the final presentation and semester 2 plan
+* Met with Elise to work on the final presentation and semester 2 plan
+
+---
+## Week of March 29 2022
+
+**Skyla:**
+*Worked on presentation deck
+
+**Greg:**
+*Assisted Max fix colouring bug on front end graphs
+*Worked on presentation deck
+
+**Elise:**
+*Worked on presentation deck
+
+**Max:**
+*Fix colouring bug on front end graphs
+*Worked on presentation deck
+
+**Justin:**
+*Worked on presentation deck
+
+**Ahmad:**
+*Worked on presentation deck
