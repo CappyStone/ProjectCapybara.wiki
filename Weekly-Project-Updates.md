@@ -401,21 +401,21 @@
 ## Week of March 29 2022
 
 **Skyla:**
-*Worked on presentation deck
+* Worked on presentation deck
 
 **Greg:**
-*Assisted Max fix colouring bug on front end graphs
-*Worked on presentation deck
+* Assisted Max fix colouring bug on front end graphs
+* Worked on presentation deck
 
 **Elise:**
-*Worked on presentation deck
+* Worked on presentation deck
 
 **Max:**
-*Fix colouring bug on front end graphs
-*Worked on presentation deck
+* Fix colouring bug on front end graphs
+* Worked on presentation deck
 
 **Justin:**
-*Worked on presentation deck
+* Worked on presentation deck
 
 **Ahmad:**
-*Worked on presentation deck
+* Worked on presentation deck
