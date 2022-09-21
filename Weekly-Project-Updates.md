@@ -419,3 +419,28 @@
 
 **Ahmad:**
 * Worked on presentation deck
+
+---
+## Week of September 22 2022
+
+**Skyla:**
+* Added config.js file back to repo
+* Met with the team to discuss goals for this semester
+* Created noreply.greenstorm@gmail.com, our email to send out notifications to users
+* Implemented automatic sign up email to new users when they are added to a company
+* Worked with Elise to create sign up email
+
+**Greg:**
+* 
+
+**Elise:**
+* 
+
+**Max:**
+* 
+
+**Justin:**
+* 
+
+**Ahmad:**
+* 
