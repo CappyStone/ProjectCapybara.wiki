@@ -434,7 +434,8 @@
 * 
 
 **Elise:**
-* 
+* Tested confirmation email for email creation
+* Formatted confirmation email through Postman
 
 **Max:**
 * Had a chat with secondary customer Carley to re-onboard into the project, just as a reminder
