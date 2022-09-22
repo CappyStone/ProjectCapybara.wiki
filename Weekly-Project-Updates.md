@@ -437,7 +437,8 @@
 * 
 
 **Max:**
-* 
+* Had a chat with secondary customer Carley to re-onboard into the project, just as a reminder
+* Began the styling of company creation page, a bit behind schedule 
 
 **Justin:**
 * 
