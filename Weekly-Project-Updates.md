@@ -449,3 +449,25 @@
 
 **Ahmad:**
 * 
+
+---
+## Week of September 29 2022
+
+**Skyla:**
+*
+
+**Greg:**
+* 
+
+**Elise:**
+* 
+
+**Max:**
+* 
+
+**Justin:**
+* Fixed a number of tests preventing server deployment
+* Improved server errors with Greg
+
+**Ahmad:**
+* 
