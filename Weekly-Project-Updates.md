@@ -442,7 +442,10 @@
 * Began the styling of company creation page, a bit behind schedule 
 
 **Justin:**
-* 
+* Fixed bugs relating to admin rights (employee removal & deletion)
+* Began working on the ability for a user to be a part of multiple companies
+* Began updating client UI to accommodate upcoming features
+* Met with team to discuss plans for this semester
 
 **Ahmad:**
 * 
