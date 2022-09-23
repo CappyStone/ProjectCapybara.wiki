@@ -431,7 +431,8 @@
 * Worked with Elise to create sign up email
 
 **Greg:**
-* 
+* Helped fix test cases for Justin's changes
+* Looked into finding efficiency data for appliances
 
 **Elise:**
 * Tested confirmation email for email creation
@@ -457,7 +458,8 @@
 *
 
 **Greg:**
-* 
+* Improved server errors with Justin
+* Made python script to find prices for cars off of autotrader.ca
 
 **Elise:**
 * 
