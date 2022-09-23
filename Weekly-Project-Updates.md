@@ -473,10 +473,11 @@
 **Justin:**
 * Fixed a number of tests preventing server deployment
 * Improved server errors with Greg
-* Finished multi-company support for users
+* Finished multi-company support for users, including new company creation
 * Added button animations on client
 * Added drop-down menu to client for account-related actions
 * Added some new visual styles to client
+* Fixed a number of UI bugs
 
 **Ahmad:**
 * 
