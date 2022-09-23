@@ -432,6 +432,7 @@
 
 **Greg:**
 * Helped fix test cases for Justin's changes
+* Helped Skyla test out invite emails
 * Looked into finding efficiency data for appliances
 
 **Elise:**
