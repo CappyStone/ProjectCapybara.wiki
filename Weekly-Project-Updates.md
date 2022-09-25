@@ -478,6 +478,7 @@
 * Added drop-down menu to client for account-related actions
 * Added some new visual styles to client
 * Fixed a number of UI bugs
+* Began working on dashboard UI
 
 **Ahmad:**
 * 
