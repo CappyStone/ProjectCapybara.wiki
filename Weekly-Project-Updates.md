@@ -479,6 +479,7 @@
 * Added some new visual styles to client
 * Fixed a number of UI bugs
 * Began working on dashboard UI
+* Made client mobile-friendly
 
 **Ahmad:**
 * 
