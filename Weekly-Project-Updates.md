@@ -471,7 +471,7 @@
 * 
 
 **Justin:**
-* Fixed a number of tests preventing server deployment
+* Fixed a number of tests preventing server deployment (twice)
 * Improved server errors with Greg
 * Finished multi-company support for users, including new company creation
 * Added button animations on client
