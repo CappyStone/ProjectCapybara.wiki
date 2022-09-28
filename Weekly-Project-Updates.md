@@ -472,7 +472,7 @@
 
 **Justin:**
 * Fixed a number of tests preventing server deployment (twice)
-* Improved server errors with Greg
+* Improved server errors with Greg and Skyla (twice)
 * Finished multi-company support for users, including new company creation
 * Added button animations on client
 * Added drop-down menu to client for account-related actions
