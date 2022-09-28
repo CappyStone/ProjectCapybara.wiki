@@ -483,6 +483,7 @@
 * Added vehicle search by make and model (client & server)
 * Added ability to add and delete vehicles from a company (client & server)
 * Refined modal pop-over visuals
+* Added an actual activity indicator
 
 **Ahmad:**
 * 
