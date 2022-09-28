@@ -480,6 +480,9 @@
 * Fixed a number of UI bugs
 * Began working on dashboard UI
 * Made client mobile-friendly
+* Added vehicle search by make and model (client & server)
+* Added ability to add and delete vehicles from a company (client & server)
+* Refined modal pop-over visuals
 
 **Ahmad:**
 * 
