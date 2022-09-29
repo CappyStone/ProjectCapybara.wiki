@@ -466,6 +466,7 @@
 * Made python script to find prices for cars off of autotrader.ca
 * Made API for deleting equipment and added test cases for it as well as getAssociatedCompanies
 * Worked with Ahmad to populate DB with cars
+* Worked with Justin to resolve test case issues
 
 **Elise:**
 * 
