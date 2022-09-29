@@ -490,4 +490,5 @@
 * Added an actual activity indicator
 
 **Ahmad:**
-* 
+* Worked with Greg to populate DB with cars and to find prices
+* Worked on finding a new mapping API (https://developer.mapquest.com/) to potentially calculate mileage
