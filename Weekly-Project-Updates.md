@@ -456,7 +456,10 @@
 ## Week of September 29 2022
 
 **Skyla:**
-*
+* Approved several Prs
+* Created new plan for next phase of development and limited project scope to two key features - calculate vehicle emissions per month, estimate shipping route emissions 
+* In the process of developing two new apis, update vehicle odometer readings, update vehicle mileage readings and calculate emissions using this data
+* working with max and elise on front end user input forms
 
 **Greg:**
 * Improved server errors with Justin
