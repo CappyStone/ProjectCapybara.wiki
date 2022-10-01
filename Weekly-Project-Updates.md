@@ -492,3 +492,19 @@
 **Ahmad:**
 * Worked with Greg to populate DB with cars and to find prices
 * Worked on finding a new mapping API (https://developer.mapquest.com/) to potentially calculate mileage
+
+---
+## Week of October 6 2022
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Fixed bug causing company creator to load forever for users with no associated companies
+
+**Ahmad:**
