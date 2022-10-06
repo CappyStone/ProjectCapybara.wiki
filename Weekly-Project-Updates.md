@@ -515,3 +515,20 @@
 * Added trips page and most of the necessary UI to record trips
 
 **Ahmad:**
+
+---
+## Week of October 13 2022
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Worked on fixing server tests with Greg
+* Fixed bugs preventing vehicles from being added and removed from a company
+
+**Ahmad:**
