@@ -1,7 +1,7 @@
 # Updated NoSQL schema (Oct 6 2022)
 ![overall schema](https://drive.google.com/uc?export=view&id=1mz1128NT2CBh6S3YGHN6C6ICWVVBORj0)
 
-![company container schema](https://drive.google.com/uc?export=view&id=1BuPrzot0c-k7Vn0F3SO_NxNf2QYuYTM3)
+![company container schema](https://drive.google.com/uc?export=view&id=1I6OlrxIHNBFB9N6PtppVW_338gsF31h9)
 
 ![company equipment schema](https://drive.google.com/uc?export=view&id=1cKj909GQFXyrmhUVr0hBBR5iF6yf2-v1)
 
