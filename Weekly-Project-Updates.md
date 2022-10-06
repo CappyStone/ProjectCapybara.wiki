@@ -503,6 +503,9 @@
 
 **Greg:**
 * Changed property names in db to ensure they use only alphanumeric characters
+* Added electric cars to db
+* Moved cars from testDB to prodDB
+* Updated db architecture diagrams
 
 **Elise:**
 
@@ -522,6 +525,8 @@
 **Skyla:**
 
 **Greg:**
+* Worked with Justin to fix/remove existing Server tests
+* Worked with Justin to fix APIs for new equipment DB properties
 
 **Elise:**
 
