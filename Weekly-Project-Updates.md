@@ -508,5 +508,7 @@
 **Justin:**
 * Fixed bug causing company creator to load forever for users with no associated companies
 * Added ability to configure company vehicles with a license plate upon creation (client & server)
+* Added license plate information in other important parts of the UI
+* Added trips page and most of the necessary UI to record trips
 
 **Ahmad:**
