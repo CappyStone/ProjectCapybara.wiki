@@ -497,6 +497,9 @@
 ## Week of October 6 2022
 
 **Skyla:**
+* Helped Greg change database schema 
+* Created new API to store km readings per trip 
+* In progress -- creating an api to calculate carbon emissions per trip, need database updates to move forward with progress
 
 **Greg:**
 * Changed property names in db to ensure they use only alphanumeric characters
