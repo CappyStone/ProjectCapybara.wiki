@@ -10,6 +10,10 @@
 * Company(companyID, companyName, companyAddress, contactEmail, employees, ownedEquipment)
 * Equipment(equipmentID, year, price, productName, vehicleClass, manufacturer, cityFuelConsumption, hwyFuelConsumption, combFuelConsumption, cO2Emissions, cO2Rating, smogRating, fuelType)
 
+## Important Notes
+* Changed schema as project scope changed, now focusing on cars.
+* For gasoline cars cityFuelConsumption, hwyFuelConsumption, and combFuelConsumption are litres / 100km. For electric it is kWh / 100km which can be coverted to gas by dividing by 8.9 (1 litre of gas = 8.9 kWh). cO2Emissions is g/km. cO2Rating and smogRating are rated 1 - 10 with 1 being worst and 10 being best. 
+
 
 # NoSQL schema (Feb 7 2022)
 ![overall schema](https://drive.google.com/uc?export=view&id=1TSUH8urUSwqKOKFeNlsmxxEYaxF5qUFB)
