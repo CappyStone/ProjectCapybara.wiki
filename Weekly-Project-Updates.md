@@ -499,6 +499,7 @@
 **Skyla:**
 
 **Greg:**
+* Changed property names in db to ensure they use only alphanumeric characters
 
 **Elise:**
 
