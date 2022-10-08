@@ -535,5 +535,8 @@
 **Justin:**
 * Worked on fixing server tests with Greg
 * Fixed bugs preventing vehicles from being added and removed from a company
+* Created MapQuest account for GreenStorm
+* Got MapQuest requests working on server
+* Began hooking up MapQuest functionality on Client
 
 **Ahmad:**
