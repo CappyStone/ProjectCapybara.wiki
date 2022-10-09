@@ -540,5 +540,6 @@
 * Got MapQuest requests working on server
 * Began hooking up MapQuest functionality on Client
 * Merged MapQuest wrapper API into Skyla's trip adding API
+* Added viewable list of trips to client (plus server changes to accommodate this)
 
 **Ahmad:**
