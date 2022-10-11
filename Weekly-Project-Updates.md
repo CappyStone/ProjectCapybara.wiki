@@ -541,6 +541,6 @@
 * Began hooking up MapQuest functionality on Client
 * Merged MapQuest wrapper API into Skyla's trip adding API
 * Added viewable list of trips to client (plus server changes to accommodate this)
-* Updated login component to bring it more in line with the rest of the app
+* Updated login component's design to bring it more in line with the rest of the app
 
 **Ahmad:**
