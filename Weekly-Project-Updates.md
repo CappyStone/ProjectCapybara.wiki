@@ -542,5 +542,6 @@
 * Merged MapQuest wrapper API into Skyla's trip adding API
 * Added viewable list of trips to client (plus server changes to accommodate this)
 * Updated login component's design to bring it more in line with the rest of the app
+* Fix page display flow, so that the login screen no longer appears for a split-second after reload
 
 **Ahmad:**
