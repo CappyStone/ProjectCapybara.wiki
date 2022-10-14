@@ -520,13 +520,16 @@
 **Ahmad:**
 
 ---
-## Week of October 13 2022
+## Week of October 13 2022 (Meeting postponed to Oct 15)
 
 **Skyla:**
 
 **Greg:**
 * Worked with Justin to fix/remove existing Server tests
 * Worked with Justin to fix APIs for new equipment DB properties
+* Changed db to no longer repeated manufacturer info in the productName
+* Fixed issue where adding vehicle to company removed the companies address
+* Added backend tests about finding vehicles and getCompanyVehicles
 
 **Elise:**
 
