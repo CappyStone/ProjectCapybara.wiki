@@ -547,11 +547,12 @@
 * Updated login component's design to bring it more in line with the rest of the app
 * Fix page display flow, so that the login screen no longer appears for a split-second after reload
 * Slowly but surely, being severely worn down by my course load
+* Continued to suffer at the hands of my professors
 
 **Ahmad:**
 
 ---
-## Week of October 13 2022 (Meeting postponed to Oct 18)
+## Week of October 20 2022
 
 **Skyla:**
 
