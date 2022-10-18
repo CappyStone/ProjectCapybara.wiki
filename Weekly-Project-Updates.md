@@ -563,7 +563,7 @@
 
 **Justin:**
 * Worked on fixing trip adding on prod with Skyla (turns out, the "experimental" node `fetch()` function /really/ is experimental)
-* Got pile-driven by my other courses (thanks, C++)
+* Got pile-driven by my other courses (thanks, C++ labs & assignments)
 * Spoke with Mustafa to let him know about our progress
 
 **Ahmad:**
