@@ -563,7 +563,7 @@
 **Max:**
 
 **Justin:**
-* Worked on fixing trip adding on prod with Skyla (turns out, the "experimental" node `fetch()` function /really/ is experimental)
+* Worked on fixing trip adding on prod with Skyla (turns out, the "experimental" node `fetch()` function *really* is experimental)
 * Helped Skyla get Outlook login support running
 * Spoke with Mustafa to let him know about our progress
 * Got pile-driven by my other courses (thanks, C++ labs & assignments)
