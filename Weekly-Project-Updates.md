@@ -523,6 +523,8 @@
 ## Week of October 13 2022 (Meeting postponed to Oct 18)
 
 **Skyla:**
+* Started development of outlook authentication support
+* Investigated with Justin into why trip addition was not working, no conclusive results or reason yet.
 
 **Greg:**
 * Worked with Justin to fix/remove existing Server tests
@@ -555,6 +557,9 @@
 ## Week of October 20 2022
 
 **Skyla:**
+* Released a patch to fix MapQuest Bug with Justin -- see his update for more detail 
+* Added outlook support and got it into prod 
+* Worked with Ahmad to create the PR for his map image feature
 
 **Greg:**
 
