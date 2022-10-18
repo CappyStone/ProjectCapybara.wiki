@@ -520,7 +520,7 @@
 **Ahmad:**
 
 ---
-## Week of October 13 2022 (Meeting postponed to Oct 15)
+## Week of October 13 2022 (Meeting postponed to Oct 18)
 
 **Skyla:**
 
@@ -547,5 +547,23 @@
 * Updated login component's design to bring it more in line with the rest of the app
 * Fix page display flow, so that the login screen no longer appears for a split-second after reload
 * Slowly but surely, being severely worn down by my course load
+
+**Ahmad:**
+
+---
+## Week of October 13 2022 (Meeting postponed to Oct 18)
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Worked on fixing trip adding on prod with Skyla (turns out, the "experimental" node `fetch()` function /really/ is experimental)
+* Got pile-driven by my other courses
+* Spoke with Mustafa to let him know about our progress
 
 **Ahmad:**
