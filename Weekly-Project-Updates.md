@@ -572,7 +572,7 @@
 * Helped Skyla get Outlook login support running
 * Spoke with Mustafa to let him know about our progress
 * Reviewed several PRs
-* Got pile-driven by my other courses (thanks, C++ labs & assignments)
+* Got pile-driven by my other courses (thanks, C++ labs, assignments, test and midterm)
 
 
 **Ahmad:**
