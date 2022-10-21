@@ -560,6 +560,7 @@
 * Released a patch to fix MapQuest Bug with Justin -- see his update for more detail 
 * Added outlook support and got it into prod 
 * Worked with Ahmad to create the PR for his map image feature
+* Added two more parameters to trip in the database to record start and end destination
 
 **Greg:**
 
