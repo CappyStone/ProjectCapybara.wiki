@@ -5,3 +5,5 @@
 * Most fuel efficient equipment owned 
 * Least fuel efficient owned
 * if there is an electric vehicle --> cost over fuel savings graph to see breakeven point
+* Fuel used by vehicle
+* Distance travelled by month
