@@ -563,6 +563,9 @@
 * Added two more parameters to trip in the database to record start and end destination
 
 **Greg:**
+* Fixed old test case that passed but didn't function properly.
+* Created new test cases for APIs involving trips.
+* Starting development on front end tests.
 
 **Elise:**
 
