@@ -561,6 +561,12 @@
 * Added outlook support and got it into prod 
 * Worked with Ahmad to create the PR for his map image feature
 * Added two more parameters to trip in the database to record start and end destination
+* Added names for employees on back end and front end
+* Finalized dashboard content with justin and greg 
+* Patched blank trip bug
+* Created an API to dynamically send content from database to front end depending on type of graph needed
+* approved several prs
+
 
 **Greg:**
 * Fixed old test case that passed but didn't function properly.
