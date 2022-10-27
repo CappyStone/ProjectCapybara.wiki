@@ -576,8 +576,8 @@
 * Helped Skyla get Outlook login support running
 * Spoke with Mustafa to let him know about our progress
 * Reviewed numerous PRs
-* Improved trip list
-* Improved trip details UI
+* Significantly improved trip list
+* Significantly improved trip details UI
 * Fixed an SQL query on server
 * Redesigned the login buttons
 * Made dashboard graphs actually work
