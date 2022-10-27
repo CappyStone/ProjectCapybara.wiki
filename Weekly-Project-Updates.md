@@ -575,10 +575,15 @@
 * Worked on fixing trip adding on prod with Skyla (turns out, the "experimental" node `fetch()` function really *is* experimental)
 * Helped Skyla get Outlook login support running
 * Spoke with Mustafa to let him know about our progress
-* Reviewed several PRs
+* Reviewed numerous PRs
 * Improved trip details UI
 * Fixed an SQL query on server
 * Redesigned the login buttons
+* Made dashboard graphs actually work
+* Improved dashboard graph styles
+* Began working on dashboard user configuration
+* Fixed numerous server issues with Skyla and Greg
+* Added a fuel use calculation fallback in case MapQuest doesn't work (because MapQuest broke)
 * Got pile-driven by my other courses (thanks, C++ labs, assignments, test and midterm)
 
 
