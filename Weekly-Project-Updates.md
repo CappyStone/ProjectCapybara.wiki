@@ -610,5 +610,6 @@
 **Justin:**
 * Added a date range picker to dashboard and styled it
 * Fixed the backend tests again
+* Reviewed several PRs
 
 **Ahmad:**
