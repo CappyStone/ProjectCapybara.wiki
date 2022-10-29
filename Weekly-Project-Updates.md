@@ -595,3 +595,20 @@
 
 
 **Ahmad:**
+
+---
+## Week of October 27 2022
+
+**Skyla:**
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+* Added a date range picker to dashboard and styled it
+* Fixed the backend tests again
+
+**Ahmad:**
