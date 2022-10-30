@@ -609,6 +609,8 @@
 
 **Justin:**
 * Added a date range picker to dashboard and styled it
+* Updated server to accommodate date range feature
+* Set up storing dashboard configs in cloud
 * Fixed the backend tests again
 * Reviewed several PRs
 
