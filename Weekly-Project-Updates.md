@@ -600,6 +600,12 @@
 ## Week of October 27 2022
 
 **Skyla:**
+* updated database partition key and ported all database info to new container 
+* created several apis: 
+* update company name
+* update company contact email
+* update company address
+* tried to fix backend test to use new db container, needed lots of help
 
 **Greg:**
 
