@@ -621,3 +621,21 @@
 * Reviewed several PRs
 
 **Ahmad:**
+
+---
+## Week of November 27 2022
+
+**Skyla:**
+* Patched dashboard deletion bug in the database
+* creating an API to return first trip time stamp to aid front end development
+
+**Greg:**
+
+**Elise:**
+
+**Max:**
+
+**Justin:**
+*
+
+**Ahmad:**
