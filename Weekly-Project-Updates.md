@@ -608,6 +608,7 @@
 * tried to fix backend test to use new db container, needed lots of help
 
 **Greg:**
+* Implemented frontend selenium tests in JavaScript
 
 **Elise:**
 
@@ -630,6 +631,9 @@
 * creating an API to return first trip time stamp to aid front end development
 
 **Greg:**
+* Increased amount of cars in the database
+* Changed front-end tests to use python as it avoids juggling of async tests in JS
+* Added new back end tests
 
 **Elise:**
 
