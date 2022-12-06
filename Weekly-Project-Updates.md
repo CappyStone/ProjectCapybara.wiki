@@ -641,5 +641,6 @@
 
 **Justin:**
 * ngl i have not updated this wiki in a while because i've been swamped with not only this project, but other courses. However, I have continued to develop the Dashboard and have been working on fixing a lot of bugs, many of which were serious
+* also have grinded out fixes and improvements for the whole app alongside Skyla and Greg
 
 **Ahmad:**
